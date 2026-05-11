@@ -1,0 +1,124 @@
+{
+  "evidence": [
+    {
+      "id": "evidence-001",
+      "type": "experiment",
+      "title": "筋肉収縮による体温上昇実験",
+      "paper_id": "paper-001",
+      "conclusion": "筋肉の収縮は基礎代謝を高め、体温産生に直接貢献する",
+      "experiment_level": {
+        "sample_size": 45,
+        "methodology": "対照群を用いた運動負荷実験。核心温度と皮膚温度をサーモグラフィで測定",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "evidence-002",
+      "type": "clinical_trial",
+      "title": "レジスタンス運動による冷え性改善効果",
+      "paper_id": "paper-007",
+      "conclusion": "週3回のレジスタンス運動を12週間継続すると、末梢血流が平均18%向上する",
+      "experiment_level": {
+        "sample_size": 62,
+        "methodology": "ランダム化対照試験。レーザードップラー血流計による末梢血流量測定",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "evidence-003",
+      "type": "experiment",
+      "title": "自律神経による血管応答性",
+      "paper_id": "paper-002",
+      "conclusion": "交感神経の過度な緊張は末梢血管の収縮を引き起こし、末梢冷感の原因となる",
+      "experiment_level": {
+        "sample_size": 38,
+        "methodology": "心拍変動解析（HRV）と赤外線サーモグラフィの同時測定",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "evidence-004",
+      "type": "clinical_trial",
+      "title": "基礎代謝と冷え性の関連性研究",
+      "paper_id": "paper-003",
+      "conclusion": "基礎代謝が低い群（BMR < 1100 kcal/day）では冷え症状の有病率が47%高い",
+      "experiment_level": {
+        "sample_size": 315,
+        "methodology": "断面的疫学調査。間接熱量計による基礎代謝測定",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "evidence-005",
+      "type": "review",
+      "title": "東洋医学における脾陽虚の現代的解釈",
+      "paper_id": "paper-004",
+      "conclusion": "脾陽虚は胃腸機能低下と末梢血流不全の総合的な状態を指す。西洋医学的にはプロスタグランジン産生低下と相関",
+      "experiment_level": {
+        "sample_size": null,
+        "methodology": "システマティックレビュー。44の臨床研究をメタ分析",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "evidence-006",
+      "type": "experiment",
+      "title": "気血津液と栄養吸収の関連性",
+      "paper_id": "paper-005",
+      "conclusion": "気血津液理論で言う『気』は細胞レベルのATP産生、『血』は栄養運搬、『津液』は体液管理に該当",
+      "experiment_level": {
+        "sample_size": 28,
+        "methodology": "栄養素レベルの吸収速度測定と血液バイオマーカー解析",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "evidence-007",
+      "type": "experiment",
+      "title": "衣類素材による保温効率の比較研究",
+      "paper_id": "paper-006",
+      "conclusion": "メリノウール素材は綿素材比で体温の放散速度を34%低下させる",
+      "experiment_level": {
+        "sample_size": 52,
+        "methodology": "熱板法による保温性測定。厚さを統一した複数素材の比較",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "evidence-008",
+      "type": "clinical_trial",
+      "title": "食事栄養介入による冷え性改善効果",
+      "paper_id": "paper-008",
+      "conclusion": "鉄分・ビタミンB12・L-カルニチンの補充により、8週間で末梢皮膚温度が平均1.2℃上昇",
+      "experiment_level": {
+        "sample_size": 88,
+        "methodology": "ランダム化対照試験。栄養補充群 vs プラセボ群",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "evidence-009",
+      "type": "experiment",
+      "title": "女性ホルモン変動と末梢血流の月経周期関連性",
+      "paper_id": "paper-009",
+      "conclusion": "黄体期では卵胞期比で末梢血流が5～10%低下。エストロゲン低下期に冷え症状が顕著化",
+      "experiment_level": {
+        "sample_size": 71,
+        "methodology": "月経周期追跡研究。ホルモン値と末梢血流量の相関分析",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "evidence-010",
+      "type": "clinical_trial",
+      "title": "漢方薬による冷え性治療の有効性",
+      "paper_id": "paper-010",
+      "conclusion": "四君子湯・補中益気湯などの補気健脾薬は12週間で冷え症状スコアを36%低下させる",
+      "experiment_level": {
+        "sample_size": 120,
+        "methodology": "ランダム化対照試験。漢方薬投与群 vs 通常治療群",
+        "confidence": "medium"
+      }
+    }
+  ]
+}

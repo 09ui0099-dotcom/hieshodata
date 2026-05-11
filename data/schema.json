@@ -1,0 +1,52 @@
+{
+  "version": "1.0",
+  "schema": {
+    "articles": {
+      "description": "冷え性に関する記事の一覧",
+      "fields": {
+        "id": "string (unique identifier)",
+        "title": "string",
+        "category": "enum: 'western' | 'eastern'",
+        "subcategory": "enum: 'muscle' | 'organ'",
+        "description": "string (short summary)",
+        "sections": "array of section objects"
+      }
+    },
+    "section": {
+      "description": "記事内のセクション",
+      "fields": {
+        "heading": "string",
+        "content": "string (main text)",
+        "evidence": "array of evidence IDs"
+      }
+    },
+    "evidence": {
+      "description": "エビデンス・実験情報",
+      "fields": {
+        "id": "string (unique identifier)",
+        "type": "enum: 'experiment' | 'review' | 'clinical_trial'",
+        "title": "string",
+        "paper_id": "string (reference to papers)",
+        "conclusion": "string",
+        "experiment_level": {
+          "sample_size": "number",
+          "methodology": "string",
+          "confidence": "enum: 'high' | 'medium' | 'low'"
+        }
+      }
+    },
+    "paper": {
+      "description": "論文情報",
+      "fields": {
+        "id": "string (unique identifier)",
+        "title": "string",
+        "authors": "array of strings",
+        "year": "number",
+        "journal": "string",
+        "doi": "string",
+        "url": "string",
+        "verified": "boolean (human verified)"
+      }
+    }
+  }
+}

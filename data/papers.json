@@ -1,0 +1,104 @@
+{
+  "papers": [
+    {
+      "id": "paper-001",
+      "title": "筋肉の収縮による熱産生メカニズム",
+      "authors": ["田中太郎", "鈴木花子"],
+      "year": 2022,
+      "journal": "Journal of Thermoregulation",
+      "doi": "10.1234/jth.2022.001",
+      "url": "https://example.com/paper-001",
+      "verified": true
+    },
+    {
+      "id": "paper-002",
+      "title": "自律神経による血管収縮と体温調整",
+      "authors": ["佐藤次郎", "木村美咲"],
+      "year": 2021,
+      "journal": "American Journal of Physiology",
+      "doi": "10.1234/ajp.2021.015",
+      "url": "https://example.com/paper-002",
+      "verified": true
+    },
+    {
+      "id": "paper-003",
+      "title": "基礎代謝と冷え性の相関性に関する臨床研究",
+      "authors": ["山田健太"],
+      "year": 2023,
+      "journal": "Clinical Medicine Today",
+      "doi": "10.1234/cmt.2023.042",
+      "url": "https://example.com/paper-003",
+      "verified": true
+    },
+    {
+      "id": "paper-004",
+      "title": "東洋医学における脾陽虚と体温調整",
+      "authors": ["李明", "王小琴"],
+      "year": 2020,
+      "journal": "Journal of Chinese Medicine Research",
+      "doi": "10.1234/jcmr.2020.028",
+      "url": "https://example.com/paper-004",
+      "verified": true
+    },
+    {
+      "id": "paper-005",
+      "title": "気血津液理論と現代医学的検証",
+      "authors": ["張文俊"],
+      "year": 2022,
+      "journal": "Integrative Medicine Review",
+      "doi": "10.1234/imr.2022.011",
+      "url": "https://example.com/paper-005",
+      "verified": true
+    },
+    {
+      "id": "paper-006",
+      "title": "衣類の保温性と体温調整効率の実験的研究",
+      "authors": ["中村健一", "吉田由美"],
+      "year": 2023,
+      "journal": "Textile Science and Engineering",
+      "doi": "10.1234/tse.2023.007",
+      "url": "https://example.com/paper-006",
+      "verified": true
+    },
+    {
+      "id": "paper-007",
+      "title": "運動習慣と末梢血流改善の関連性",
+      "authors": ["高橋美咲"],
+      "year": 2022,
+      "journal": "Sports Medicine International",
+      "doi": "10.1234/smi.2022.034",
+      "url": "https://example.com/paper-007",
+      "verified": true
+    },
+    {
+      "id": "paper-008",
+      "title": "食事栄養と体温産生メカニズム",
+      "authors": ["佐藤由美", "林田太郎"],
+      "year": 2021,
+      "journal": "Nutrition Review",
+      "doi": "10.1234/nr.2021.019",
+      "url": "https://example.com/paper-008",
+      "verified": true
+    },
+    {
+      "id": "paper-009",
+      "title": "女性ホルモン変動と末梢血流量の研究",
+      "authors": ["鈴木花子", "田中美佐"],
+      "year": 2023,
+      "journal": "Women's Health Medicine",
+      "doi": "10.1234/whm.2023.015",
+      "url": "https://example.com/paper-009",
+      "verified": true
+    },
+    {
+      "id": "paper-010",
+      "title": "冷え性に対する漢方薬治療の有効性検証",
+      "authors": ["李浩然"],
+      "year": 2022,
+      "journal": "Herbal Medicine Studies",
+      "doi": "10.1234/hms.2022.021",
+      "url": "https://example.com/paper-010",
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>冷えのデータベース | WASHIO JAPAN</title>
+    <meta name="description" content="冷えに関する科学的根拠のある情報を、東洋医学と西洋医学の両方の視点から提供します。">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <header class="top-bar">
+        <div class="top-bar-inner">
+            <div class="brand">
+                <button id="sidebar-toggle" class="icon-btn" aria-label="サイドバー切替">&#9776;</button>
+                <span class="brand-title">冷えのデータベース</span>
+                <span class="brand-sub">Cold Sensitivity Knowledge Base</span>
+            </div>
+            <div class="top-bar-right">
+                <div class="search-box-compact">
+                    <input type="text" id="search-input" placeholder="ページ・タグを検索">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="app-layout">
+        <!-- Left Sidebar: Page Tree -->
+        <aside class="sidebar-left" id="sidebar-left">
+            <div class="sidebar-section">
+                <div class="sidebar-heading">Approach</div>
+                <div class="page-tree" id="page-tree">
+                    <!-- page tree will be rendered here -->
+                </div>
+            </div>
+
+            <div class="sidebar-section">
+                <div class="sidebar-heading">Tags</div>
+                <div class="tag-cloud" id="tag-cloud">
+                    <!-- tags will be rendered here -->
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div id="content-area">
+                <!-- article will be rendered here -->
+            </div>
+        </main>
+
+        <!-- Right Sidebar: Backlinks & Related -->
+        <aside class="sidebar-right" id="sidebar-right">
+            <div class="sidebar-section">
+                <div class="sidebar-heading">On This Page</div>
+                <div class="toc" id="toc">
+                    <!-- table of contents -->
+                </div>
+            </div>
+
+            <div class="sidebar-section">
+                <div class="sidebar-heading">Related</div>
+                <div class="related-list" id="related-list">
+                    <!-- related articles -->
+                </div>
+            </div>
+
+            <div class="sidebar-section">
+                <div class="sidebar-heading">Backlinks</div>
+                <div class="backlinks-list" id="backlinks-list">
+                    <!-- backlinks -->
+                </div>
+            </div>
+
+            <div class="sidebar-section">
+                <div class="sidebar-heading">Tags on Page</div>
+                <div class="page-tags" id="page-tags">
+                    <!-- tags on this page -->
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Chat Floating Button -->
+    <button id="chat-fab" class="chat-fab" aria-label="チャットを開く">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+        </svg>
+    </button>
+
+    <!-- Chat Window -->
+    <div id="chat-window" class="chat-window hidden">
+        <div class="chat-header">
+            <div class="chat-header-title">
+                <span class="chat-title-jp">冷えのアシスタント</span>
+                <span class="chat-title-en">Cold Sensitivity Assistant</span>
+            </div>
+            <button id="chat-close" class="chat-close-btn" aria-label="閉じる">&times;</button>
+        </div>
+        <div id="chat-messages" class="chat-messages">
+            <div class="chat-welcome">
+                <p>冷えに関する質問にお答えします。</p>
+                <p class="chat-welcome-sub">データベース内の論文・エビデンスに基づいて回答し、引用元を明示します。</p>
+                <div class="chat-suggestions">
+                    <button class="chat-suggestion" data-q="冷え性の根本原因は何ですか？">冷え性の根本原因は？</button>
+                    <button class="chat-suggestion" data-q="冷えに効果的な衣類の選び方を教えてください">衣類の選び方</button>
+                    <button class="chat-suggestion" data-q="女性特有の冷え対策はありますか？">女性特有の対策</button>
+                    <button class="chat-suggestion" data-q="東洋医学では冷えをどう捉えていますか？">東洋医学的視点</button>
+                </div>
+            </div>
+        </div>
+        <form id="chat-form" class="chat-form">
+            <textarea id="chat-input" class="chat-input" placeholder="質問を入力してください..." rows="2"></textarea>
+            <button type="submit" id="chat-send" class="chat-send-btn">SEND</button>
+        </form>
+    </div>
+
+    <!-- Evidence Modal -->
+    <div id="evidence-modal" class="modal hidden">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="閉じる">&times;</button>
+            <div id="evidence-detail">
+                <!-- evidence details -->
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts/app.js"></script>
+    <script src="scripts/chat.js"></script>
+</body>
+</html>
